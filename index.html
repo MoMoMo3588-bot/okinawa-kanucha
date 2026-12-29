@@ -3,7 +3,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@500;600&display=swap');
 .knc{--ink:#14292d;--sea:#1c6470;--mist:#edf2f2;--line:#c9d4d5;--sub:#506266;--night:#0d1d28;
 --min:'Zen Old Mincho','Hiragino Mincho ProN','Yu Mincho',YuMincho,serif;
-max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;font-size:15px;line-height:2;text-align:left;overflow-wrap:anywhere;word-break:auto-phrase}
+max-width:none;margin:0;--g:20px;color:var(--ink);background:#fff;font-family:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;font-size:15px;line-height:2;text-align:left;overflow-wrap:anywhere;word-break:auto-phrase}
 .knc *{box-sizing:border-box}
 .knc p,.knc h1,.knc h2,.knc h3,.knc ul,.knc dl,.knc dd,.knc figure{margin:0;padding:0}
 .knc ul{list-style:none}
@@ -66,6 +66,16 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc .knc-cond{margin-top:12px;border-top:1px solid var(--line)}
 .knc .knc-cond div{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);line-height:1.8}
 .knc .knc-cond dt{font-weight:500}
+/* 部屋の2枚・夜の色 */
+.knc{overflow-x:clip}
+.knc .knc-duo{margin:40px calc(50% - 50vw) 0;display:grid;gap:3px}
+.knc .knc-duo figure{position:relative;color:#fff;background:var(--night)}
+.knc .knc-duo img{height:116vw;max-height:640px;object-fit:cover}
+.knc .knc-duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:120px 20px 26px;font-size:14px;line-height:1.9;background:linear-gradient(transparent,rgba(6,16,24,.82))}
+.knc .knc-duo b{display:block;font-family:var(--min);font-size:40px;font-weight:500;line-height:1.4;letter-spacing:.06em}
+.knc .knc-dark{margin-top:96px;padding-top:72px;padding-bottom:72px;background:var(--night);color:#fff;--ink:#fff;--sub:#b4c3c9;--line:#30434f}
+.knc .knc-dark .knc-dine td{color:#8fa3ab}
+.knc .knc-dark .knc-dine td.off{background:#e9d9a8;color:var(--night);font-weight:700}
 /* 時間割 */
 .knc .knc-day{margin-top:64px!important;padding-bottom:12px!important;border-bottom:1px solid var(--ink)!important;font-size:24px!important;font-weight:500!important}
 .knc .knc-stop{padding:30px 0 10px}
@@ -139,24 +149,32 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc details[open] summary::after{display:none}
 .knc details p{padding:0 0 24px}
 @media(min-width:760px){
+.knc{--g:max(48px,calc((100% - 1080px)/2))}
 .knc{font-size:16px}
-.knc .knc-sec{padding:136px 48px 0}
-.knc .knc-hero img{height:720px;object-position:50% 100%}
-.knc .knc-title{top:40px;right:auto;left:56px;font-size:44px}
-.knc .knc-place{padding:110px 48px 28px;font-size:16px}
-.knc .knc-intro{padding:80px 48px 0;font-size:24px}
-.knc .knc-facts{grid-template-columns:repeat(3,1fr);column-gap:32px;margin:56px 48px 0}
-.knc .knc-nav{padding:26px 48px 0}
+.knc .knc-sec{padding:136px var(--g) 0}
+.knc .knc-hero img{height:clamp(600px,56vw,860px);object-position:50% 45%}
+.knc .knc-title span{display:inline}
+.knc .knc-duo{margin-top:64px;grid-template-columns:1fr 1fr}
+.knc .knc-duo img{height:clamp(520px,48vw,820px);max-height:none}
+.knc .knc-duo figcaption{padding:160px 40px 40px;font-size:16px}
+.knc .knc-duo figure:first-child figcaption{padding-left:var(--g)}
+.knc .knc-duo b{font-size:clamp(44px,4.4vw,68px)}
+.knc .knc-dark{margin-top:136px;padding-top:120px!important;padding-bottom:120px!important}
+.knc .knc-title{top:40px;right:auto;left:var(--g);writing-mode:horizontal-tb;font-size:clamp(46px,5.4vw,88px);letter-spacing:.06em;line-height:1.4}
+.knc .knc-place{padding:110px var(--g) 32px;font-size:16px}
+.knc .knc-intro{padding:80px var(--g) 0;font-size:24px}
+.knc .knc-facts{grid-template-columns:repeat(3,1fr);column-gap:32px;margin:56px var(--g) 0}
+.knc .knc-nav{padding:26px var(--g) 0}
 .knc .knc-cartgift{display:grid;grid-template-columns:1.25fr 1fr;align-items:end;margin:48px 0 0 -48px}
 .knc .knc-cartgift div{padding:0 0 0 40px}
 .knc .knc-cartgift h3{font-size:24px}
-.knc .knc-pick{margin:56px 48px 0;padding:30px 36px}
+.knc .knc-pick{margin:56px var(--g) 0;padding:30px 36px}
 .knc .knc-pick b{font-size:28px}.knc .knc-pick span{font-size:15px}
-.knc .knc-up{margin:56px -48px 0;grid-template-columns:1fr 1fr;gap:40px 3px}
-.knc .knc-up .from{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;align-items:end;padding-left:48px}
+.knc .knc-up{margin:56px 0 0;grid-template-columns:1fr 1fr;gap:48px 32px}
+.knc .knc-up .from{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;align-items:end}
 .knc .knc-up .from img{order:0;aspect-ratio:16/9}
 .knc .knc-up .from p{padding:0 48px 0 32px;font-size:26px}
-.knc .knc-up .to p{padding:18px 32px 0 48px;font-size:30px}.knc .knc-up .to+.to p{padding-left:24px}
+.knc .knc-up .to p{padding:18px 0 0;font-size:30px}
 .knc .knc-up p.t{font-size:16px!important}
 .knc .knc-cond div{grid-template-columns:150px 1fr}
 .knc .knc-stay{margin-top:56px}
@@ -170,12 +188,12 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc .knc-stop img{grid-column:3;grid-row:1/4;margin:0;width:100%}
 .knc .knc-day{margin-top:88px!important;font-size:30px!important}
 .knc .knc-band{margin-top:136px}
-.knc .knc-band img{height:620px}
-.knc .knc-band p{left:48px;top:64px}
+.knc .knc-band img{height:clamp(560px,48vw,780px);max-height:none;object-position:50% 60%}
+.knc .knc-band p{left:var(--g);top:72px}
 .knc .knc-room{grid-template-columns:1.45fr 1fr;gap:40px;align-items:end;margin-top:72px}
-.knc .knc-room figure{margin:0 0 0 -48px}
+.knc .knc-room figure{margin:0}
 .knc .knc-room:nth-of-type(even){grid-template-columns:1fr 1.45fr}
-.knc .knc-room:nth-of-type(even)>figure{order:2;margin:0 -48px 0 0}
+.knc .knc-room:nth-of-type(even)>figure{order:2;margin:0}
 .knc .knc-room h3{font-size:26px}
 .knc .knc-wings thead{display:table-header-group}
 .knc .knc-wings tr{display:table-row}
@@ -186,12 +204,12 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc .knc-who img{margin:0;width:100%}
 .knc .knc-row{grid-template-columns:200px repeat(12,1fr);align-items:center;margin-bottom:22px}
 .knc .knc-row b{grid-column:auto}
-.knc .knc-pair,.knc .knc-strip{grid-template-columns:repeat(4,1fr);margin:48px -48px 0}
+.knc .knc-pair,.knc .knc-strip{grid-template-columns:repeat(4,1fr);margin:48px 0 0}
 .knc .knc-dine th:first-child{font-size:18px}
 .knc .knc-dine td,.knc .knc-dine thead th:not(:first-child){font-size:15px}
-.knc .knc-wide{margin:48px -48px 0;width:calc(100% + 96px)!important;aspect-ratio:2/1}
+.knc .knc-wide{margin:72px calc(50% - 50vw) 0;width:100vw!important;aspect-ratio:auto;height:clamp(480px,46vw,760px)}
 .knc .knc-move{grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}
-.knc .knc-honest{margin-top:136px;padding:96px 48px}
+.knc .knc-honest{margin-top:136px;padding:96px var(--g)}
 .knc .knc-voice{grid-template-columns:240px 1fr 1fr;gap:36px}
 }
 </style>
@@ -220,10 +238,9 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <section class="knc-sec" id="knc-gift">
 <h2>スタンダードの料金で、<br>海側の棟を選べる</h2>
 <p class="knc-lead">2連泊以上のJ-TRIP限定プラン（例）です。アゼリアとオーキッドを、スタンダードと同じ料金にしました。どちらも全室が海側です。予約のときに、泊まりたいお部屋を選んでください。</p>
-<div class="knc-up">
-<div class="from"><img src="img/std2.jpg" alt="ソファと木の家具が並ぶスタンダードツインの室内" width="1200" height="900" loading="lazy"><p><span>このお部屋と同じ料金で</span>スタンダード</p></div>
-<div class="to"><img src="img/aze2.jpg" alt="ベッドの向こうに海が見えるアゼリアの客室" width="1200" height="900" loading="lazy"><p><span>選べるお部屋</span>アゼリア</p><p class="t">ガラス張りの浴室と、天蓋付きのベッド。部屋の中から海を眺めたい方へ。</p></div>
-<div class="to"><img src="img/ork2.jpg" alt="海を見渡すオーキッドのバルコニーとジェットバス" width="1200" height="900" loading="lazy"><p><span>選べるお部屋</span>オーキッド</p><p class="t">バルコニーにジェットバス。ビーチの近くで、海風にあたりたい方へ。</p></div>
+<div class="knc-duo">
+<figure><img src="img/aze2.jpg" alt="ベッドの向こうに海が見えるアゼリアの客室" width="1200" height="900" loading="lazy"><figcaption><b>アゼリア</b>ガラス張りの浴室と、天蓋付きのベッド。部屋の中から、海を眺める。</figcaption></figure>
+<figure><img src="img/ork2.jpg" alt="海を見渡すオーキッドのバルコニーとジェットバス" width="1200" height="900" loading="lazy"><figcaption><b>オーキッド</b>ビーチのそばの棟。バルコニーのジェットバスで、海風にあたる。</figcaption></figure>
 </div>
 <img class="knc-wide" src="img/cart.jpg" alt="カヌチャのレンタルカートで並木道を走る2人" width="1200" height="900" loading="lazy">
 <h3 style="margin-top:28px">レンタルカートも無料<span class="knc-ex">例</span></h3>
@@ -334,7 +351,7 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <p class="knc-note">屋外プールとビーチは、2026年度は3月末から10月末ごろまで。インドアプールは有料で、開く時間は時期によって変わります。2027年5月24日〜31日は全館休館の予定です。2027年度の日程は変わることがあります。</p>
 </section>
 
-<section class="knc-sec" id="knc-dine">
+<section class="knc-sec knc-dark" id="knc-dine">
 <h2>夕食は、休みの日から決める</h2>
 <p class="knc-lead">カヌチャの夕食は、ホテルの中で選べます。お店ごとに休みの曜日が違うので、着く曜日に合わせて順番を決めておくと安心です。</p>
 <table class="knc-dine">
@@ -420,7 +437,7 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 </section>
 
 <footer class="knc-band"><img src="img/beach.jpg" alt="静かなカヌチャビーチとヤシの木" width="1200" height="900" loading="lazy"><p>次の沖縄は、<br>街ごと泊まる。</p></footer>
-<p class="knc-note" style="padding:0 20px 40px">2026年12月29日時点の内容です。営業日、時間、料金は変わることがあります。写真はイメージです。</p>
+<p class="knc-note" style="padding:0 var(--g) 40px">2026年12月29日時点の内容です。営業日、時間、料金は変わることがあります。写真はイメージです。</p>
 </div>
 
 </body></html>
