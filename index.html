@@ -52,6 +52,20 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc .knc-tick ul{margin-top:14px;border-top:1px solid var(--line)}
 .knc .knc-tick li{display:grid;grid-template-columns:52px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline;line-height:1.7}
 .knc .knc-tick b{font-family:var(--min);font-size:19px;font-weight:600;color:var(--sea)}
+.knc .knc-pick{display:block;margin:40px 20px 0;padding:22px 20px;background:var(--sea);color:#fff;text-decoration:none}
+.knc .knc-pick b{display:block;font-family:var(--min);font-size:21px;font-weight:600;line-height:1.6}
+.knc .knc-pick span{display:block;margin-top:6px;font-size:13px;line-height:1.7}
+.knc .knc-up{margin:32px -20px 0;display:grid;gap:28px}
+.knc .knc-up img{aspect-ratio:4/3;object-fit:cover}
+.knc .knc-up .from img{aspect-ratio:2/1}
+.knc .knc-up p{padding:14px 20px 0;font-family:var(--min);font-size:24px;font-weight:600;line-height:1.5}
+.knc .knc-up .from p{font-size:19px;font-weight:500}
+.knc .knc-up span{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:13px;font-weight:400;color:var(--sub)}
+.knc .knc-up p.t{padding-top:6px;font-family:inherit;font-size:15px;font-weight:400;line-height:1.9}
+.knc .knc-stay tr.key th,.knc .knc-stay tr.key td:not(.no){font-family:var(--min);font-size:15px;font-weight:600;color:var(--sea);line-height:1.5}
+.knc .knc-cond{margin-top:12px;border-top:1px solid var(--line)}
+.knc .knc-cond div{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);line-height:1.8}
+.knc .knc-cond dt{font-weight:500}
 /* 時間割 */
 .knc .knc-day{margin-top:64px!important;padding-bottom:12px!important;border-bottom:1px solid var(--ink)!important;font-size:24px!important;font-weight:500!important}
 .knc .knc-stop{padding:30px 0 10px}
@@ -136,6 +150,15 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 .knc .knc-cartgift{display:grid;grid-template-columns:1.25fr 1fr;align-items:end;margin:48px 0 0 -48px}
 .knc .knc-cartgift div{padding:0 0 0 40px}
 .knc .knc-cartgift h3{font-size:24px}
+.knc .knc-pick{margin:56px 48px 0;padding:30px 36px}
+.knc .knc-pick b{font-size:28px}.knc .knc-pick span{font-size:15px}
+.knc .knc-up{margin:56px -48px 0;grid-template-columns:1fr 1fr;gap:40px 3px}
+.knc .knc-up .from{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;align-items:end;padding-left:48px}
+.knc .knc-up .from img{order:0;aspect-ratio:16/9}
+.knc .knc-up .from p{padding:0 48px 0 32px;font-size:26px}
+.knc .knc-up .to p{padding:18px 32px 0 48px;font-size:30px}.knc .knc-up .to+.to p{padding-left:24px}
+.knc .knc-up p.t{font-size:16px!important}
+.knc .knc-cond div{grid-template-columns:150px 1fr}
 .knc .knc-stay{margin-top:56px}
 .knc .knc-stay thead th{font-size:20px}
 .knc .knc-stay td,.knc .knc-stay tbody th{font-size:15px}
@@ -180,6 +203,7 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <p class="knc-place">沖縄・名護<br>カヌチャベイホテル＆ヴィラズ</p>
 </header>
 <p class="knc-intro">約80万坪のリゾートを、自分たちのカートで走る。海へ、プールへ、夕ごはんへ。カヌチャは、ひとつの街に泊まるようなホテルです。</p>
+<a class="knc-pick" href="#knc-gift"><b>スタンダードの料金で、アゼリアかオーキッドへ</b><span>J-TRIP限定　2連泊から無料アップグレード（例）</span></a>
 
 <dl class="knc-facts">
 <div><dt>場所</dt><dd>名護市の東海岸</dd></div>
@@ -190,34 +214,36 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <div><dt>ホテルの中の移動</dt><dd>カートか無料のトロリーバス</dd></div>
 </dl>
 <nav class="knc-nav" aria-label="ページの目次">
-<a href="#knc-gift">特典</a><a href="#knc-road">2泊3日の過ごし方</a><a href="#knc-room">お部屋の選び方</a><a href="#knc-who">だれと行く？</a><a href="#knc-cal">いつ行く？</a><a href="#knc-dine">夕食</a><a href="#knc-move">移動</a><a href="#knc-honest">行く前に知っておくこと</a>
+<a href="#knc-gift">限定プラン</a><a href="#knc-road">2泊3日の過ごし方</a><a href="#knc-room">お部屋の選び方</a><a href="#knc-who">だれと行く？</a><a href="#knc-cal">いつ行く？</a><a href="#knc-dine">夕食</a><a href="#knc-move">移動</a><a href="#knc-honest">行く前に知っておくこと</a>
 </nav>
 
 <section class="knc-sec" id="knc-gift">
-<h2>J-TRIPで泊まると、<br>1泊目からカートが付きます</h2>
-<p class="knc-lead">広いカヌチャは、カートがあるかどうかで楽しさが変わります。だから、1泊でも付く特典にしました。連泊すると、さらに増えます。</p>
-<div class="knc-gift">
-<div class="knc-cartgift">
-<img src="img/cart.jpg" alt="カヌチャのレンタルカートで並木道を走る2人" width="1200" height="900" loading="lazy">
-<div><h3>1部屋に1台、レンタルカート<span class="knc-ex">例</span></h3>
-<p>5人まで乗れます。24時間借りると6,050円のカートです。運転する方は、普通運転免許証をお持ちください。</p></div>
+<h2>スタンダードの料金で、<br>海側の棟に泊まる</h2>
+<p class="knc-lead">J-TRIP限定の、無料アップグレードプラン（例）です。2連泊以上で、お部屋がアゼリアかオーキッドに変わります。どちらも全室が海側。お好きなほうを選べます。</p>
+<div class="knc-up">
+<div class="from"><img src="img/std2.jpg" alt="ソファと木の家具が並ぶスタンダードツインの室内" width="1200" height="900" loading="lazy"><p><span>お支払いは</span>スタンダードの料金</p></div>
+<div class="to"><img src="img/aze2.jpg" alt="ベッドの向こうに海が見えるアゼリアの客室" width="1200" height="900" loading="lazy"><p><span>泊まるのは</span>アゼリア</p><p class="t">ガラス張りの浴室と、天蓋付きのベッド。部屋の中から海を眺めたい方へ。</p></div>
+<div class="to"><img src="img/ork2.jpg" alt="海を見渡すオーキッドのバルコニーとジェットバス" width="1200" height="900" loading="lazy"><p><span>または</span>オーキッド</p><p class="t">バルコニーにジェットバス。ビーチの近くで、海風にあたりたい方へ。</p></div>
 </div>
+<img class="knc-wide" src="img/cart.jpg" alt="カヌチャのレンタルカートで並木道を走る2人" width="1200" height="900" loading="lazy">
+<h3 style="margin-top:28px">カートも、夕食も付きます</h3>
 <table class="knc-stay">
 <thead><tr><th></th><th>1泊</th><th>2連泊</th><th>3連泊〜</th></tr></thead>
 <tbody>
+<tr class="key"><th>アップグレード<br>お部屋</th><td class="no">なし</td><td>無料</td><td>無料</td></tr>
 <tr><th>レンタルカート<br>1部屋1台</th><td>付く</td><td>付く</td><td>付く</td></tr>
-<tr><th>館内利用券<br>大人1名</th><td>1,000円分</td><td>2,000円分</td><td>3,000円分<br>（3連泊の場合）</td></tr>
+<tr><th>朝食</th><td>付く</td><td>付く</td><td>付く</td></tr>
 <tr><th>カヌチャチケット<br>1部屋</th><td class="no">なし</td><td>2枚</td><td>3枚</td></tr>
 <tr><th>夕食 滞在中1回<br>和・洋・中・BBQ</th><td class="no">なし</td><td class="no">なし</td><td>4種類から選ぶ</td></tr>
-<tr><th>駐車場<br>1台</th><td class="no">なし</td><td>無料</td><td>無料</td></tr>
 </tbody>
 </table>
-</div>
-<div class="knc-sum">
-<p>大人2名で3連泊なら<span class="knc-ex">例</span></p>
-<strong>37,750円相当</strong>
-<p class="knc-note" style="margin-top:8px">内訳：カート3日分18,150円、館内利用券6,000円、夕食2名分12,100円（パラディのブッフェの場合）、駐車場1,500円。カヌチャチケット3枚は合計に入れていません。</p>
-</div>
+<h3 style="margin-top:44px">プランの条件<span class="knc-ex">例</span></h3>
+<dl class="knc-cond">
+<div><dt>泊まれる日</dt><dd>2027年<br>アゼリア　4月1日〜9月30日<br>オーキッド　6月21日〜9月30日<br>オーキッド棟は、2月20日〜6月20日に改装工事が予定されています。</dd></div>
+<div><dt>人数</dt><dd>1部屋2名から4名まで</dd></div>
+<div><dt>お部屋</dt><dd>部屋数に限りがあります。アゼリアかオーキッドを、予約のときに選びます。</dd></div>
+<div><dt>カート</dt><dd>運転する方は、普通運転免許証をお持ちください。</dd></div>
+</dl>
 <div class="knc-tick">
 <h3>カヌチャチケットは、こう使えます</h3>
 <p>1枚ずつ、20種類以上の体験や食事に使えるチケットです。必要な枚数は、使うものによって変わります。</p>
@@ -228,7 +254,7 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <li><b>3枚</b><span>ドリンクや季節のスイーツを、3つ（1つ1枚）</span></li>
 </ul>
 </div>
-<p class="knc-note">このページの特典は、すべて見本の例です。決まった内容ではありません。カート・夕食・駐車場の金額は、2026年12月時点の料金で計算しています。</p>
+<p class="knc-note">このページの特典は、すべて見本の例です。決まった内容ではありません。</p>
 </section>
 
 <section class="knc-sec" id="knc-road">
@@ -282,7 +308,7 @@ max-width:1000px;margin:0 auto;color:var(--ink);background:#fff;font-family:'Zen
 <div class="knc-who">
 <div><img src="img/kidsg.jpg" alt="ウォーターキッズガーデンのすべり台で遊ぶ子ども" width="1200" height="900" loading="lazy"><h3>赤ちゃん、小さなお子さまと</h3><ul><li>小学生になる前のお子さまは、添い寝が無料</li><li>ベビーベッドやベビーカーは無料で借りられます（数に限りあり、要予約）</li><li>生後6か月から預けられる、有料の託児もあります</li></ul></div>
 <div><img src="img/para.jpg" alt="色あざやかなパラセールで空へ上がる2人" width="1200" height="900" loading="lazy"><h3>小学生、中学生と</h3><ul><li>夏はアクアパークとバナナボートで一日</li><li>夜はナイトプールか、星空の下へ</li><li>シーサーの色塗りは、おみやげと思い出の両方に</li></ul></div>
-<div><img src="img/ork2.jpg" alt="海を見渡すオーキッドの広いバルコニー" width="1200" height="900" loading="lazy"><h3>夫婦、カップルで</h3><ul><li>外のジェットバスか、海の見える浴室のある棟を</li><li>朝は神着の釜炊きごはん、夜はバー「カタラ」へ</li><li>昼は決めすぎず、スパかバルコニーで</li></ul></div>
+<div><img src="img/spa.jpg" alt="スパで顔のトリートメントを受ける女性" width="1200" height="900" loading="lazy"><h3>夫婦、カップルで</h3><ul><li>外のジェットバスか、海の見える浴室のある棟を</li><li>朝は神着の釜炊きごはん、夜はバー「カタラ」へ</li><li>昼は決めすぎず、スパかバルコニーで</li></ul></div>
 <div><img src="img/golf13.jpg" alt="海へ向かって打つカヌチャゴルフコースの13番ホール" width="1200" height="900" loading="lazy"><h3>三世代、仲間と</h3><ul><li>5名で泊まるなら、82㎡のジャスミンか、96㎡のニューコテージ</li><li>18ホールのゴルフは、森から海へ景色が変わります。3ホールだけのプレーも</li><li>歩くのが大変な方も、カートとトロリーバスなら一緒に回れます</li></ul></div>
 </div>
 </section>
